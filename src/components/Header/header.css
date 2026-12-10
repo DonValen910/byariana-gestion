@@ -1,0 +1,37 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--color-rose);
+  margin: 12px 1rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: 60px;
+}
+
+.header__navegation {
+  display: flex;
+  gap: 1rem;
+}
+
+.header__link {
+  border: 1px solid transparent;
+  padding: 8px 12px;
+  border-radius: 60px;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    opacity 0.3s ease,
+    border 0.3s ease;
+}
+
+.header__link:hover {
+  border: 1px solid var(--color-purple);
+  background: var(--color-purple);
+  color: var(--color-white);
+  opacity: 0.75;
+}
+
+.header__link-location {
+  background: var(--color-purple);
+  color: var(--color-white);
+}
