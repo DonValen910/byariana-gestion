@@ -1,0 +1,52 @@
+@font-face {
+	font-family: "Cinzel";
+	src: url(./assets/fonts/Cinzel/Cinzel-Regular.woff2) format("woff2");
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Montserrat";
+	src: url(./assets/fonts/Montserrat/Montserrat-Regular.woff2) format("woff2");
+	font-display: swap;
+}
+
+:root {
+  --color-white: #f0f0f0;
+  --color-light-gray: #d9d9d9;
+  --color-gray: #6b6b6b;
+  --color-black: #0f0f0f;
+  --color-yellow: #d4a84b;
+  --color-red: #b83a4b;
+  --color-rose: #e2b1e8;
+  --color-purple: #5b2a5e;
+
+  --font-title: "Cinzel";
+  --font-body: "montserrat";
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background: var(--color-white);
+  color: var(--color-black);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-title);
+}
+
+span,
+p,
+strong,
+input,
+label,
+button,
+a {
+  font-family: var(--font-body);
+}
